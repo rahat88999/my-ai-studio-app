@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance Pro",
+  "description": "স্মার্ট হাজিরা প্রো v৩.৫ - একটি পূর্ণাঙ্গ ডিজিটাল স্কুল হাজিরা, রিপোর্ট, ডায়েরি, নম্বর ও ছুটি ব্যবস্থাপনা অ্যাপ্লিকেশন।",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

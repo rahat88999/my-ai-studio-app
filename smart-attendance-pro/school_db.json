@@ -1,0 +1,51 @@
+{
+  "superAdminPassword": "admin",
+  "tenants": {
+    "default": {
+      "id": "default",
+      "schoolName": "দারুল খবীর ইসলামীক স্কুল",
+      "students": [],
+      "attendance": [],
+      "diary": [],
+      "marks": [],
+      "leaves": [],
+      "lessons": [],
+      "settings": {
+        "schoolName": "দারুল খবীর ইসলামীক স্কুল",
+        "themeColor": "#10b981",
+        "fontSize": 16,
+        "rewardMsg": "মাসে ১ দিনও যে অনুপস্থিত থাকবে না তাকে পুরস্কৃত করা হবে।",
+        "redAlertMsg": "আপনার সন্তান অত্র বিদ্যালয়ে টানা ২ দিন বা তার বেশি অনুপস্থিত। দয়া করে অফিসে এসে বা মোবাইল ফোনে যোগাযোগ করুন।",
+        "isPasswordProtected": true,
+        "appPassword": "1234",
+        "schoolLogo": "",
+        "smsProvider": "manual",
+        "smsApiKey": "",
+        "smsSenderId": "",
+        "tuitionFees": {
+          "play": 500,
+          "nursery": 600,
+          "class1": 700,
+          "class2": 800,
+          "class3": 900,
+          "class4": 1000,
+          "class5": 1100,
+          "qaida": 450,
+          "ampara": 500,
+          "quran": 600
+        },
+        "principalNotices": [
+          {
+            "id": "N-1",
+            "date": "2026-07-02",
+            "title": "স্বাগতম নোটিশ - দারুল খবীর ইসলামীক স্কুল",
+            "content": "আমাদের নতুন স্মার্ট স্কুল পোর্টাল সিস্টেমে আপনাকে স্বাগতম। এখন থেকে এই পোর্টালের মাধ্যমে ডিজিটাল হাজিরা, ডায়েরি ও সার্বিক কাজ পরিচালনা করা হবে।",
+            "author": "প্রধান শিক্ষক"
+          }
+        ],
+        "payments": {}
+      },
+      "lastModified": 2000000000000
+    }
+  }
+}

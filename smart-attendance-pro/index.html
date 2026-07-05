@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Attendance Pro</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#10b981" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      try {
+        if ('serviceWorker' in navigator) {
+          window.addEventListener('load', () => {
+            try {
+              navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('Service Worker registered with scope: ', reg.scope))
+                .catch(err => console.warn('Service Worker registration failed: ', err));
+            } catch (swErr) {
+              console.warn('Service Worker registration skipped due to iframe sandbox constraint:', swErr);
+            }
+          });
+        }
+      } catch (err) {
+        console.warn('Service Worker check skipped due to iframe sandbox constraint:', err);
+      }
+    </script>
+  </body>
+</html>
+
